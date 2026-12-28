@@ -1,0 +1,8 @@
+Criteria,Weight,Vendor A (1-5),Vendor A points,Vendor B (1-5),Vendor B points
+Data protection and privacy,25,4,20,5,25
+Security and access controls,20,5,20,4,16
+Fit with approved use cases,20,4,16,4,16
+Answer quality in testing,15,4,12,4,12
+Administration and logging,10,5,10,3,6
+Cost over three years,10,3,6,4,8
+Total (out of 100),100,,84,,83
