@@ -1,4 +1,4 @@
-# AI Workplace Rollout
+# Enterprise AI Adoption
 
 A step-by-step case study on bringing generative AI to a whole workplace safely, from the first use case to full enrollment. It follows the NIST AI Risk Management Framework (AI RMF 1.0).
 
