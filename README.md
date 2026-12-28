@@ -59,8 +59,6 @@ Cedar Valley Services is a fictional organization with 400 employees. Staff alre
 
 AI governance, NIST AI RMF, risk assessment, third-party risk management, policy writing, identity and access management, security awareness training and change management.
 
-**Related project:** [enterprise-ai-governance](https://github.com/CG-Security/enterprise-ai-governance) covers controls for AI tools already in use.
-
 ---
 
 ## Disclaimer
